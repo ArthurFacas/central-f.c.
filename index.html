@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Central F.C</title>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <header class="header">
+      <img src="logo.png" alt="Central FC" class="logo" />
+
+      <nav class="menu">
+        <a href="#home">Home</a>
+        <a href="#elenco">Elenco</a>
+        <a href="#conquistas">Conquistas</a>
+        <a href="#jogos">Jogos</a>
+        <a href="#patrocinadores">Patrocinadores</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <a href="#patrocinadores" class="btn-header"> Seja Patrocinador </a>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="division">1ª DIVISÃO • SÃO BERNARDO DO CAMPO</span>
+
+        <div class="match-card">
+          <p class="match-label">Próximo Jogo</p>
+
+          <div class="match-teams">
+            <div class="team team-home">
+              <img class="team-logo" src="logo.png" alt="Central F.C" />
+            </div>
+
+            <span class="vs">VS</span>
+
+            <div class="team team-away">
+              <span
+                class="team-logo team-logo-placeholder"
+                aria-label="Orquídeas F.C"
+              >
+                O
+              </span>
+            </div>
+          </div>
+
+          <div class="team-names">
+            <span>CENTRAL F.C</span>
+            <span>ORQUÍDEAS F.C</span>
+          </div>
+
+          <div class="match-info">
+            <p>Domingo • 10:00</p>
+            <p>Estádio do Orquídeas</p>
+          </div>
+
+          <div class="countdown">
+            <div class="countdown-item">
+              <span id="days">00</span>
+              <small>Dias</small>
+            </div>
+
+            <div class="countdown-item">
+              <span id="hours">00</span>
+              <small>Horas</small>
+            </div>
+
+            <div class="countdown-item">
+              <span id="minutes">00</span>
+              <small>Min</small>
+            </div>
+
+            <div class="countdown-item">
+              <span id="seconds">00</span>
+              <small>Seg</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="#" class="btn-primary"> Ver Elenco </a>
+
+          <a href="#" class="btn-secondary"> Como Chegar </a>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section class="site-section roster-section" id="elenco">
+        <div class="section-heading">
+          <h2>ELENCO 2026</h2>
+          <p>Conheça os atletas que representam o Central F.C. em 2026.</p>
+        </div>
+
+        <div class="roster-filter">
+          <input type="radio" name="position" id="pos-goleiros" checked />
+          <label for="pos-goleiros">Goleiros</label>
+
+          <input type="radio" name="position" id="pos-defesa" />
+          <label for="pos-defesa">Defesa</label>
+
+          <input type="radio" name="position" id="pos-meio" />
+          <label for="pos-meio">Meio</label>
+
+          <input type="radio" name="position" id="pos-ataque" />
+          <label for="pos-ataque">Ataque</label>
+        </div>
+
+        <div class="roster-grid">
+          <article class="player-card position-goleiros">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Goleiro</p>
+              <h3>Marcos Vinícius</h3>
+              <span class="player-number">01</span>
+            </div>
+          </article>
+
+          <article class="player-card position-goleiros">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Goleiro</p>
+              <h3>João Pedro</h3>
+              <span class="player-number">12</span>
+            </div>
+          </article>
+
+          <article class="player-card position-defesa">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Zagueiro</p>
+              <h3>Rafael Silva</h3>
+              <span class="player-number">04</span>
+            </div>
+          </article>
+
+          <article class="player-card position-defesa">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Lateral</p>
+              <h3>Bruno Costa</h3>
+              <span class="player-number">02</span>
+            </div>
+          </article>
+
+          <article class="player-card position-meio">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Meio-campo</p>
+              <h3>Lucas Almeida</h3>
+              <span class="player-number">08</span>
+            </div>
+          </article>
+
+          <article class="player-card position-meio">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Volante</p>
+              <h3>Diego Martins</h3>
+              <span class="player-number">05</span>
+            </div>
+          </article>
+
+          <article class="player-card position-ataque">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Atacante</p>
+              <h3>Felipe Santos</h3>
+              <span class="player-number">10</span>
+            </div>
+          </article>
+
+          <article class="player-card position-ataque">
+            <div class="player-photo"></div>
+            <div class="player-info">
+              <p>Centroavante</p>
+              <h3>Caio Henrique</h3>
+              <span class="player-number">09</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="site-section history-section" id="conquistas">
+        <div class="section-heading">
+          <span class="section-kicker">Tradição</span>
+          <h2>NOSSA HISTÓRIA</h2>
+          <p>Mais que um time, uma família.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-year">2026</span>
+            <h3>1ª Divisão SBC</h3>
+            <p>O Central inicia uma nova fase competindo no cenário principal da cidade.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-year">2025</span>
+            <h3>Campeão Amador de SBC</h3>
+            <p>Conquista marcada por união, intensidade e apoio da comunidade.</p>
+          </article>
+
+          <article class="timeline-item">
+            <span class="timeline-year">2024</span>
+            <h3>Campeão Master Copa</h3>
+            <p>Uma campanha sólida que consolidou o nome Central F.C.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="site-section games-section" id="jogos">
+        <div class="section-heading">
+          <span class="section-kicker">Temporada</span>
+          <h2>CALENDÁRIO</h2>
+        </div>
+
+        <div class="games-list">
+          <article class="game-card">
+            <span class="opponent-logo">O</span>
+            <div class="game-main">
+              <h3>Orquídeas F.C</h3>
+              <p>Estádio do Orquídeas</p>
+            </div>
+            <div class="game-meta">
+              <span>Domingo</span>
+              <strong>10:00</strong>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <span class="opponent-logo">A</span>
+            <div class="game-main">
+              <h3>Atlético SBC</h3>
+              <p>Campo Municipal</p>
+            </div>
+            <div class="game-meta">
+              <span>07 Junho</span>
+              <strong>09:30</strong>
+            </div>
+          </article>
+
+          <article class="game-card">
+            <span class="opponent-logo">U</span>
+            <div class="game-main">
+              <h3>União Jardim</h3>
+              <p>Arena Central</p>
+            </div>
+            <div class="game-meta">
+              <span>14 Junho</span>
+              <strong>11:00</strong>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="site-section sponsors-section" id="patrocinadores">
+        <div class="section-heading">
+          <span class="section-kicker">Parceiros</span>
+          <h2>QUEM ACREDITA NO CENTRAL</h2>
+        </div>
+
+        <div class="sponsors-grid">
+          <span>Patrocinador</span>
+          <span>Esporte Pro</span>
+          <span>Barbearia 10</span>
+          <span>Mercado Central</span>
+          <span>SBC Fitness</span>
+          <span>Oficina Gold</span>
+        </div>
+      </section>
+
+      <section class="site-section contact-section" id="contato">
+        <div class="section-heading">
+          <span class="section-kicker">Contato</span>
+          <h2>FALE COM O CENTRAL</h2>
+        </div>
+
+        <div class="contact-content">
+          <div class="contact-info">
+            <article>
+              <span>WhatsApp</span>
+              <strong>(11) 99999-9999</strong>
+            </article>
+
+            <article>
+              <span>Instagram</span>
+              <strong>@central.fc</strong>
+            </article>
+
+            <article>
+              <span>Endereço</span>
+              <strong>São Bernardo do Campo, SP</strong>
+            </article>
+          </div>
+
+          <form class="contact-form">
+            <input type="text" name="nome" placeholder="Nome" />
+            <input type="tel" name="telefone" placeholder="Telefone" />
+            <textarea name="mensagem" rows="5" placeholder="Mensagem"></textarea>
+            <button type="submit">ENVIAR MENSAGEM</button>
+          </form>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

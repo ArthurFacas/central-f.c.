@@ -1,7 +1,7 @@
 function comeco() {
   const inicio = Date.now();
 
-  const evento = new Date("may 31, 2026 10:00:00").getTime();
+  const evento = new Date("jun 21, 2026 10:00:00").getTime();
 
   const resultado = evento - inicio;
 
